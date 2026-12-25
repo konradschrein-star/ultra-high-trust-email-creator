@@ -1,0 +1,33 @@
+# Secrets & local device configuration
+.env
+.env.*
+!.env.example
+config.json
+
+# Runtime databases & alias exports (never commit your personal aliases)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+data/
+exports/
+logs/
+*.log
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

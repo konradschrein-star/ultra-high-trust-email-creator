@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultra-high-trust-email-creator"
+version = "1.0.0"
+description = "Automated iCloud+ Hide My Email pool builder, harvester, and 1:1 recovery-email database for high-trust account operations."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+uht-email = "uht_email.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
